@@ -1,5 +1,5 @@
 ---
-title: Massimizzare il ROI delle e-mail e best practice per coinvolgere di nuovo le persone iscritte
+title: Massimizzare il ROI delle e-mail e migliorare il coinvolgimento degli abbonati
 description: Scopri come massimizzare il ROI delle e-mail e le best practice per coinvolgere di nuovo le persone iscritte. Scopri le strategie per migliorare il coinvolgimento degli abbonati e comprendi il successo complessivo delle campagne e-mail.
 solution: Campaign
 role: User
@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '1474'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # ROI delle e-mail e best practice per coinvolgere di nuovo le persone iscritte

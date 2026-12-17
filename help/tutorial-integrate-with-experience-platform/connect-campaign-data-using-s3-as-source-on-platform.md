@@ -1,5 +1,5 @@
 ---
-title: Connettere i dati di Campaign utilizzando S3 come origine in Adobe Experience Platform
+title: Collegare i dati di Campaign a S3 su Adobe Experience Platform
 description: Scopri come acquisire i dati utilizzando un connettore di origine in Experience Platform per aggiornare i dati di profilo con i registri esportati da Campaign.
 feature: Data Management
 jira: KT-8159
@@ -28,10 +28,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '64'
-ht-degree: 100%
+source-wordcount: '62'
+ht-degree: 85%
 ---
 # Connettere i dati di Campaign utilizzando S3 come origine in Adobe Experience Platform
 

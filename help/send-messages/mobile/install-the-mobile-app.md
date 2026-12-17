@@ -1,5 +1,5 @@
 ---
-title: Installazione del canale app mobile
+title: Installare il canale app mobile
 description: Scopri come verificare se il canale dell’app mobile è installato nella tua istanza e come installarlo.
 feature: Push
 jira: KT-7961
@@ -29,7 +29,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '48'
 ht-degree: 100%

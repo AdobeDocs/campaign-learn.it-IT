@@ -1,5 +1,5 @@
 ---
-title: Approvare e pubblicare il contenuto di Experience Manager in Campaign
+title: Approvare e pubblicare contenuti Experience Manager in Campaign
 description: Scopri come creare una newsletter in Experience Manager e come procedere per approvarla e pubblicarla in Campaign.
 feature: Experience Manager Integration
 jira: KT-9597
@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '54'
-ht-degree: 100%
+source-wordcount: '53'
+ht-degree: 84%
 ---
 # Approvare e pubblicare una pagina di Experience Manager in Campaign
 
