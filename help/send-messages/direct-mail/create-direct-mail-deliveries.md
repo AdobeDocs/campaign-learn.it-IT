@@ -1,5 +1,5 @@
 ---
-title: Creare consegne di direct mailing
+title: Creare consegne Direct Mail
 description: Scopri come creare, formattare ed eseguire una consegna direct mailing.
 feature: Direct Mail
 jira: KT-7795
@@ -28,13 +28,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '33'
-ht-degree: 100%
+ht-degree: 87%
 ---
 # Creare consegne di direct mailing
 
 Scopri come funziona [!UICONTROL direct mail] in [!UICONTROL Adobe Campaign] e come creare, formattare ed eseguire una consegna [!UICONTROL direct mail].
 
->[!VIDEO](https://video.tv.adobe.com/v/3414038?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333401?quality=12&learn=on){transcript=true}

@@ -1,5 +1,5 @@
 ---
-title: Introduzione ad Adobe Campaign v8 per amministratori e sviluppatori.
+title: Adobe Campaign v8 per amministratori e sviluppatori
 description: Questo tutorial offre una panoramica delle funzionalità chiave di amministrazione e gestione dati di Campaign v8. È destinato agli amministratori e all’addetto marketing tecnico che eseguono la migrazione da Campaign Standard a Campaign v8.
 role: Admin, Developer
 level: Beginner, Experienced
@@ -36,10 +36,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '402'
-ht-degree: 13%
+source-wordcount: '399'
+ht-degree: 16%
 ---
 # Introduzione per amministratori e sviluppatori
 
@@ -47,16 +47,16 @@ Questo tutorial offre una panoramica delle funzionalità chiave di amministrazio
 
 ## Architettura di Campaign v8
 
-Consulta [Introduzione all&#39;architettura di Campaign](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/architecture/general-architecture){target="_blank"} per comprendere l&#39;architettura di Campaign prima di iniziare a strutturare e organizzare l&#39;istanza.
+Consulta [Introduzione all&#39;architettura di Campaign](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/general-architecture){target="_blank"} per comprendere l&#39;architettura di Campaign prima di iniziare a strutturare e organizzare l&#39;istanza.
 
 
 ## Installare la console client
 
 Le principali attività di amministrazione e configurazione vengono eseguite in [Admin Console]. Il primo passaggio consiste nella configurazione dell’ambiente. Nel video seguente viene illustrato come scaricare e installare Adobe Campaign Client Console e gestire la connessione all’istanza.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449889?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335375?quality=12&learn=on){transcript=true}
 
-Per ulteriori informazioni, vedere [Connessione a Campaign con la console client](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/new/connect){target="_blank"}.
+Per ulteriori informazioni, vedere [Connessione a Campaign con la console client](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/connect){target="_blank"}.
 
 ## Impostare e gestire l’accesso
 
@@ -70,19 +70,19 @@ Scopri il modello di autorizzazione generale: operatori, gruppi di operatori (ru
    * Creare gruppi di operatori e assegnare diritti denominati
    * Mappare i profili di prodotto ⇄ i gruppi di operatori
 
->[!VIDEO](https://video.tv.adobe.com/v/3505216/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3438198/?learn=on)
 
-Per una guida dettagliata e scritta, consulta la [documentazione del prodotto](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/permissions/manage-permissions){target="_blank"}.
+Per una guida dettagliata e scritta, consulta la [documentazione del prodotto](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/permissions/manage-permissions){target="_blank"}.
 
 ## Configurare l’istanza
 
-* Rivedi le [linee guida per l’implementazione di Campaign](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/config/implement/implement){target="_blank"}per scoprire come adattare Adobe Campaign ai requisiti della tua azienda e della tua struttura e organizzare l’implementazione.
-* [Configurazione canale qui](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/push/push-data-collection){target="_blank"}
-* [Configurazione di Experience Cloud Triggers](https://experienceleague.adobe.com/it/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers){target="_blank"}
+* Rivedi le [linee guida per l’implementazione di Campaign](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/implement/implement){target="_blank"}per scoprire come adattare Adobe Campaign ai requisiti della tua azienda e della tua struttura e organizzare l’implementazione.
+* [Configurazione canale qui](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/push/push-data-collection){target="_blank"}
+* [Configurazione di Experience Cloud Triggers](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers){target="_blank"}
 
 ## Distribuzione
 
-* [Importazione/esportazione pacchetto](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/packages){target="_blank"}
+* [Importazione/esportazione pacchetto](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"}
 
 ## Gestione dati
 
@@ -90,7 +90,7 @@ Per una guida dettagliata e scritta, consulta la [documentazione del prodotto](h
 
 Scopri le dimensioni targeting e le tabelle di lavoro e come Adobe Campaign gestisce i dati tra diverse origini dati.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452602?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/339992?quality=12&learn=on){transcript=true}
 
 
 ### Creare ed estendere uno schema

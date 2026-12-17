@@ -1,5 +1,5 @@
 ---
-title: Creare uno schema e un set di dati dei registri di Campaign in Adobe Experience Platform
+title: Creare schemi e set di dati dei registri di Campaign
 description: Scopri come creare uno schema e un set di dati in Adobe Experience Platform da utilizzare per acquisire i dati dei registri di Campaign in Platform.
 feature: Data Management
 jira: KT-8161
@@ -28,10 +28,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '68'
-ht-degree: 100%
+source-wordcount: '63'
+ht-degree: 90%
 ---
 # Creare uno schema e un set di dati dei registri di Campaign in Adobe Experience Platform
 

@@ -1,5 +1,5 @@
 ---
-title: Personalizzare le e-mail utilizzando i campi di personalizzazione
+title: Personalizzare Le E-Mail Utilizzando I Campi Di Personalizzazione
 description: Scopri come aggiungere un campo di personalizzazione alla riga dell’oggetto e il contenuto di una consegna e-mail.
 feature: Personalization, Email
 jira: KT-7942
@@ -30,10 +30,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '81'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # Personalizzare le e-mail utilizzando i campi di personalizzazione
 
@@ -41,4 +41,4 @@ I campi di personalizzazione sono utilizzati per la personalizzazione di primo l
 
 Scopri come aggiungere un campo di personalizzazione alla riga dell’oggetto e il contenuto di una consegna e-mail.
 
->[!VIDEO](https://video.tv.adobe.com/v/329894?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/24925?quality=12&learn=on){transcript=true}

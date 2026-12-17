@@ -34,13 +34,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '76'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # Inviare una consegna ai destinatari abbonati
 
 Scopri come unire i dati di due segmenti, creare un’e-mail di avviso per un articolo e personalizzarla in base ai dati ricevuti da un’API esterna. Continueremo a creare il flusso di lavoro iniziato nel passaggio precedente: video su [Query di articoli e valori di abbonamento dei destinatari](/help/tutorial-use-soap-apis/query-articles-and-recipient-subscription-values.md) .
 
->[!VIDEO](https://video.tv.adobe.com/v/3449572?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336904?quality=12&learn=on){transcript=true}

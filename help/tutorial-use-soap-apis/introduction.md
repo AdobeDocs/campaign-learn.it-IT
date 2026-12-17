@@ -1,5 +1,5 @@
 ---
-title: Utilizzare le API SOAP nei flussi di lavoro - Introduzione
+title: Utilizzare le API di SOAP nei flussi di lavoro - Introduzione
 description: Scopri come utilizzare le API Soap di Adobe Campaign e creare un flusso di lavoro di consegna avanzato basato sui dati ricevuti tramite l’API.
 feature: API
 jira: KT-7772
@@ -25,15 +25,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '67'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Utilizzare le API SOAP nei flussi di lavoro - Introduzione
 
 Scopri come utilizzare le API Soap di Adobe Campaign e creare un flusso di lavoro di consegna avanzato basato sui dati ricevuti tramite l’API.
 
->[!VIDEO](https://video.tv.adobe.com/v/3438343?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336639?quality=12&learn=on){transcript=true}
 
 Prossimo video: [Passaggio 1: Guida introduttiva alle API SOAP](/help/tutorial-use-soap-apis/get-started-with-soap-apis.md)

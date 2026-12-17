@@ -28,15 +28,15 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '133'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # Adattare il connettore SMS al provider SMPP
 
 Scopri come adattare il connettore SMS al provider SMPP. Ottimizza le impostazioni SMS per gestire i limiti di connessione. Scopri come configurare la velocità effettiva massima, la finestra di invio e la crittografia con TLS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453885?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/343622?quality=12&learn=on){transcript=true}
 
 Per informazioni sul protocollo SMPP, sulle impostazioni dell’account esterno o sulla risoluzione dei problemi più comuni, vedi [Protocollo e impostazioni del connettore SMS](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-protocol).

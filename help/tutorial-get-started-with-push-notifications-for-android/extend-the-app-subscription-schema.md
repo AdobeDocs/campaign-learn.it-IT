@@ -1,5 +1,5 @@
 ---
-title: Estendere lo schema di abbonamento all’app per personalizzare le notifiche push
+title: Estendere lo schema di abbonamento all’app
 description: Scopri come estendere lo schema di abbonamento all’app per memorizzare i valori di personalizzazione che Campaign riceve da un’app mobile.
 feature: Push, Schema Extension
 jira: KT-7967
@@ -39,16 +39,16 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '71'
-ht-degree: 100%
+source-wordcount: '67'
+ht-degree: 92%
 ---
 # Estendere lo schema di [!UICONTROL app subscription] per personalizzare le notifiche push
 
 Scopri come estendere lo schema di [!UICONTROL app subscription] per memorizzare i valori di personalizzazione che [!DNL Campaign] riceve da un’app mobile.
 
->[!VIDEO](https://video.tv.adobe.com/v/3445560?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/327306?quality=12&learn=on){transcript=true}
 
 **Passaggio successivo**
 

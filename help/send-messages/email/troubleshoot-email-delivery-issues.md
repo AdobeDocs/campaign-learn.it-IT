@@ -30,16 +30,16 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '42'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Risoluzione dei problemi di consegna e-mail
 
 Scopri come risolvere i problemi di consegna delle e-mail in Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426606?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334907?quality=12&learn=on){transcript=true}
 
 ## Risorse aggiuntive
 

@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '88'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # Creare campagne multicanale
 
@@ -41,4 +41,4 @@ In una campagna multicanale, una singola comunicazione di marketing utilizza piÃ
 
 Scopri come creare una campagna multicanale utilizzando e-mail, SMS e una consegna direct mailing, in base al canale preferito del destinatario.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452511?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335440?quality=12&learn=on){transcript=true}

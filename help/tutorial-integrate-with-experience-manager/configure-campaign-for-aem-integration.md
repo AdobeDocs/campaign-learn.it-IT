@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '60'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Configurare Campaign per l’integrazione con Experience Manager
 
 Scopri come configurare l’integrazione tra Experience Manager e Campaign, incluse le impostazioni più importanti da controllare e i potenziali errori da evitare.
 
->[!VIDEO](https://video.tv.adobe.com/v/3445904?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340121?quality=12&learn=on){transcript=true}

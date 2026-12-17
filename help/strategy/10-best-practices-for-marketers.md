@@ -1,5 +1,5 @@
 ---
-title: Dieci best practice per il successo Adobe Campaign per gli addetti al marketing
+title: Dieci best practice per il successo di Adobe Campaign per gli addetti al marketing
 description: Scopri le dieci best practice per aiutare i professionisti di Adobe Campaign a scoprire e accelerare la trasformazione digitale del consumatore e una migliore esperienza per i loro clienti.
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # Dieci best practice per il successo di [!DNL Adobe Campaign] per gli addetti al marketing
 
@@ -71,7 +71,7 @@ Le campagne sono valide solo quanto lo sono le strutture di dati sottostanti che
 
 Come i tuoi clienti, anche tu segui una routine quotidiana. L’invio e l’orchestrazione delle campagne devono corrispondere a tale ritmo. In caso contrario, potresti non riuscire a contattare i tuoi clienti in quanto [l’85% della posta inviata non viene aperta e il 98% della posta inviata non riceve un click-through](https://www.validity.com/resource-center/state-of-email-2021/).
 
-Ad esempio, se i clienti controllano il telefono al mattino per le migliori offerte, prendi in considerazione la possibilità di inviare loro un messaggio promozionale. Se cercando la tendenza più in voga durante la notte, prendi in considerazione l&#39;invio di un&#39;e-mail di follow-up con un codice promozionale per la spedizione gratuita. È anche importante utilizzare lo strumento mappa di calore in [!DNL Campaign] per tracciare quando vengono eseguiti i flussi di lavoro e gli invii. Coordinare e facilitare le comunicazioni tra più marchi può risultare impegnativo. [Tenere d&#39;occhio e conoscere il ritmo, la cadenza e la tempistica delle e-mail](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic-blogs/predictive-send-time-optimization-with-adobe-campaign/ba-p/561554?profile.language=it) è prezioso per la stabilità e la forza complessiva del messaggio e dell’istanza di Campaign.
+Ad esempio, se i clienti controllano il telefono al mattino per le migliori offerte, prendi in considerazione la possibilità di inviare loro un messaggio promozionale. Se cercando la tendenza più in voga durante la notte, prendi in considerazione l&#39;invio di un&#39;e-mail di follow-up con un codice promozionale per la spedizione gratuita. È anche importante utilizzare lo strumento mappa di calore in [!DNL Campaign] per tracciare quando vengono eseguiti i flussi di lavoro e gli invii. Coordinare e facilitare le comunicazioni tra più marchi può risultare impegnativo. [Tenere d&#39;occhio e conoscere il ritmo, la cadenza e la tempistica delle e-mail](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic-blogs/predictive-send-time-optimization-with-adobe-campaign/ba-p/561554) è prezioso per la stabilità e la forza complessiva del messaggio e dell’istanza di Campaign.
 
 ## &#x200B;4. Utilizzare la personalizzazione dove è importante
 

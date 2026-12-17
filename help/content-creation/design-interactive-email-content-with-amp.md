@@ -1,5 +1,5 @@
 ---
-title: Progettare i contenuti delle e-mail interattive con AMP
+title: Progettare contenuti e-mail interattivi con AMP
 description: Scopri come configurare il contenuto delle e-mail in formato AMP.
 feature: Email, Email Design
 jira: KT-7946
@@ -33,10 +33,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '109'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # Definizione del contenuto delle e-mail interattive con AMP
 
@@ -46,6 +46,6 @@ Attualmente solo Gmail, Outlook e Mail.ru supportano il formato AMP.
 
 Il video seguente spiega come attivare AMP in Adobe Campaign e ne illustra l’utilizzo.
 
->[!VIDEO](https://video.tv.adobe.com/v/39583?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on){transcript=true}
 
 Per ulteriori informazioni, consulta la [documentazione del prodotto](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/sending-emails/defining-interactive-content.html?lang=it#about-amp-for-email).

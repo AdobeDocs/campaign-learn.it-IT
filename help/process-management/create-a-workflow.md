@@ -27,7 +27,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '90'
 ht-degree: 100%
@@ -40,4 +40,4 @@ I flussi di lavoro si verificano in vari contesti e fasi del processo di gestion
 
 Questo video spiega come creare un flusso di lavoro in Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/329886?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/25559?quality=12&learn=on){transcript=true}

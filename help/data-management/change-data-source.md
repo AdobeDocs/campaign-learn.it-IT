@@ -1,5 +1,5 @@
 ---
-title: Modificare l’origine dati
+title: Modificare Data Source
 description: Scopri come modificare l’origine dati di una tabella di lavoro del flusso di lavoro utilizzando l’attività Modifica origine dati per gestire in modo flessibile i dati tra le diverse origini, come FDA, FFDA e database locale.
 feature: Data Management
 jira: KT-8379
@@ -29,13 +29,13 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '74'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # Modificare l’origine dati
 
 Scopri come modificare l’origine dati di una tabella di lavoro del flusso di lavoro utilizzando l’attività Modifica origine dati per gestire in modo flessibile i dati tra le diverse origini, come FDA, FFDA e database locale.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449538?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340064?quality=12&learn=on){transcript=true}

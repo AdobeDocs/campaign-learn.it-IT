@@ -1,5 +1,5 @@
 ---
-title: Tutorials sulla Console client di Adobe Campaign v8
+title: Tutorial su Campaign v8
 description: Adobe Campaign fornisce una piattaforma per la progettazione di esperienze cliente cross-channel, un ambiente per l’orchestrazione visiva delle campagne, una gestione delle interazioni in tempo reale e un’esecuzione cross-channel. La presente guida utente contiene video e tutorial sulle numerose funzioni e caratteristiche della Console client di Adobe Campaign v8.
 sub-product: Campaign V8
 feature: Overview
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Customer experience
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 100%
+source-wordcount: '470'
+ht-degree: 99%
 ---
 # Tutorials sulla Console client di Adobe Campaign v8
 
@@ -51,7 +51,7 @@ Adobe Campaign fornisce una piattaforma per la progettazione di esperienze clien
 Consulta
 
 >[!INFO]
-> Hai delle domande? Vuoi condividere la tua esperienza o scambiare idee con altri utenti? O forse vuoi inviare al team Adobe un feedback sui contenuti di apprendimento? Partecipa alla conversazione nel [thread della community di apprendimento Adobe Campaign](https://experienceleaguecommunities.adobe.com?lang=it:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096).
+> Hai delle domande? Vuoi condividere la tua esperienza o scambiare idee con altri utenti? O forse vuoi inviare al team Adobe un feedback sui contenuti di apprendimento? Partecipa alla conversazione nel [thread della community di apprendimento Adobe Campaign](https://experienceleaguecommunities.adobe.com:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096).
 > 
 > Questi tutorial non sono quelli che stai cercando?
 > Consulta i [tutorial sull’interfaccia utente web di Adobe Campaign](https://experienceleague.adobe.com/docs/campaign-web-learn/tutorials/overview.html?lang=it) per informazioni su come utilizzare l’interfaccia utente di Campaign Web.

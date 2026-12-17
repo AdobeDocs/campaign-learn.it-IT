@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: fc09322a-8f3d-5905-be3d-96adfa806a40
     internal-label: Delivery Templates
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '59'
-ht-degree: 100%
+ht-degree: 89%
 ---
 
 # Attività di consegna e-mail e attività di consegna
@@ -26,4 +26,4 @@ Un’[!UICONTROL Delivery-type activity] consente di creare un’azione di conse
 
 Questo video spiega come distribuire un modello di consegna e-mail. Spiega la differenza tra una consegna e-mail e un flusso di lavoro di consegna.
 
->[!VIDEO](https://video.tv.adobe.com/v/329668?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/24065?quality=12&learn=on){transcript=true}

@@ -1,5 +1,5 @@
 ---
-title: Progettare le e-mail per la consegna
+title: Progettare le e-mail per ottimizzarne la consegna
 description: Scopri come applicare le best practice per la consegna delle e-mail.
 feature: Email, Deliverability
 jira: KT-7849
@@ -26,16 +26,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '46'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Progettare le e-mail per la consegna
 
 Scopri come applicare le best practice per la consegna delle e-mail.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452011?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333471?quality=12&learn=on){transcript=true}
 
 ## Risorse aggiuntive
 

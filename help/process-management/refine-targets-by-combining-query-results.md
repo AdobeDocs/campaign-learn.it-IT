@@ -1,5 +1,5 @@
 ---
-title: Ottimizzare i target attraverso la combinazione dei risultati delle query
+title: Ottimizzare le destinazioni attraverso la combinazione dei risultati delle query
 description: Scopri come perfezionare il target utilizzando le attività di intersezione o di unione per combinare i risultati delle query in un flusso di lavoro.
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-7844
@@ -32,13 +32,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '50'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Ottimizzare i target attraverso la combinazione dei risultati delle query
 
 Scopri come perfezionare il target utilizzando le attività di intersezione o di unione per combinare i risultati delle query in un flusso di lavoro.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426432?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334304?quality=12&learn=on){transcript=true}
